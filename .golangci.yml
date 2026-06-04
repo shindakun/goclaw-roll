@@ -1,0 +1,12 @@
+# golangci-lint v2 configuration for goclaw-roll.
+# Run locally with: golangci-lint run ./...
+version: "2"
+
+linters:
+  # The curated default set (errcheck, govet, ineffassign, staticcheck, unused).
+  # CI fails on any finding.
+  default: standard
+
+formatters:
+  enable:
+    - gofmt
